@@ -97,5 +97,3 @@ routes/     -> API Routes
 
 This project is licensed under the MIT License.
 
-```
-```

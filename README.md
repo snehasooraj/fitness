@@ -1,4 +1,4 @@
-````md
+
 # FitTrack
 
 A full-stack fitness tracking web application built using the MERN stack.
